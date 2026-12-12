@@ -1,0 +1,46 @@
+name: Validate extension
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install development dependencies
+        run: npm ci
+
+      - name: Check JavaScript syntax
+        run: npm run check
+
+      - name: Run robustness tests
+        run: npm test
+
+      - name: Build EGO archive
+        run: npm run package
+
+      - name: Upload EGO archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: adguard-assistant-ego
+          path: dist/adguard-assistant@nilocnt.zip

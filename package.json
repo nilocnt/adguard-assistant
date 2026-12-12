@@ -1,0 +1,16 @@
+{
+  "name": "adguard-assistant-gnome-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node tests/robustness.test.mjs",
+    "check": "for f in *.js tests/*.mjs; do node --check \"$f\" || exit; done",
+    "package": "python3 scripts/build-zip.py"
+  },
+  "devDependencies": {
+    "@eslint/config-helpers": "0.4.1",
+    "eslint": "9.38.0",
+    "eslint-config-gnome": "git+https://gitlab.gnome.org/World/javascript/eslint-config-gnome.git#c479d059e8d9ea99c3b53c2ea43abf7fdb05eb51"
+  }
+}

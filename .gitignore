@@ -1,0 +1,16 @@
+# Development dependencies and generated archive
+node_modules/
+dist/
+npm-debug.log*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak

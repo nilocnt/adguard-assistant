@@ -1,0 +1,15 @@
+{
+  "name": "AdGuard Assistant",
+  "description": "A native GNOME control center for AdGuard CLI.\n\nUnofficial. Not made by AdGuard. This is a GNOME Shell port of AdGuard UI for Linux by its authors (https://github.com/dominik-najberg/AdGuard-UI-Linux), GPL-3.0-or-later.\n\nUses the clipboard only when you press a copy button: commands, and the diagnostics report.\n\nIndependent project. Not affiliated with or endorsed by AdGuard Software Ltd.; AdGuard is a trademark of AdGuard Software Ltd.",
+  "uuid": "adguard-assistant@nilocnt",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/nilocnt/adguard-assistant"
+}
